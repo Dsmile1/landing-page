@@ -1,0 +1,38 @@
+* {
+    margin: 2%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+header{
+    display: flex;
+    justify-content: space-evenly;
+    height: 20vh;
+background-color: black;
+position: sticky;
+top: 1px;
+align-items: center;
+padding: 0% 8%;
+}
+main{
+    section{  
+   display: flex;
+    justify-content: space-between;
+    height: 10vh;
+    width: 5;
+    background-color: blue;
+    position: sticky;
+    align-items: center;     
+    }
+ 
+    div {
+        
+   display: flex;
+    justify-content: space-between;
+    height: 10vh;
+    width: 5;
+    background-color: slateblue;
+    position: sticky;
+    align-items: center; 
+}
+
+}

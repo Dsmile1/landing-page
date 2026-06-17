@@ -1,0 +1,30 @@
+main {
+  border: 1px solid blue;
+  width: 95vw;
+  height: 70v;
+  display: flex;
+  flex-direction:column;
+  justify-content: center;
+  gap: 20px;
+  align-items: end;
+}
+div {
+    background-color: aqua;
+    height: 20vh;
+    width: 10%;
+}
+.one{
+    background-color: rgb(12, 235, 235);
+    height: 20vh;
+    width: 10vh;
+}
+.two{
+ background-color: black;
+    height: 20vh;
+    width: 10vh;   
+}
+.three {
+  background-color: green;
+    height: 20vh;
+    width: 10vh;  
+}
